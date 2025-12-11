@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --neon: #B9FF66;
+  --dark: #191A23;
+  --light: #F3F3F3;
+}
+
+body {
+  font-family: "Poppins", system-ui, sans-serif;
+  background: #ffffff;
+  color: var(--dark);
+}
+
+.soft-shadow {
+  box-shadow: 0 12px 0 rgba(25, 26, 35, 0.95);
+}
+
+.testi-bubble {
+  border-radius: 28px;
+  border: 2px solid var(--neon);
+}
